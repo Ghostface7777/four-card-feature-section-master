@@ -1,0 +1,120 @@
+:root{
+--Red: hsl(0, 78%, 62%);
+--Cyan: hsl(180, 62%, 55%);
+--Orange: hsl(34, 97%, 64%);
+--Blue: hsl(212, 86%, 64%);
+--Grey-500: hsl(234, 12%, 34%);
+--Grey-400: hsl(212, 6%, 44%);
+--White: hsl(0, 0%, 100%);
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family:sans-serif;
+    padding: 1rem;
+    background-color:bisque;
+}
+.container{
+    max-width: 15rem;
+    width: 100%;
+    background-color: var(--White);
+    padding: 1rem;
+    
+}
+header{
+    text-align: center;
+    margin: 1rem 0 1rem 0;
+}
+.entete{
+    color: var(--Grey-400);
+    font-size: 1rem;
+}
+header h3{
+    font-size: 1rem;
+    color: black;
+    margin: .3rem 0 .8rem 0;
+}
+.h-text{
+    color: var(--Grey-400);
+    font-size: .8rem;
+    margin-bottom: 3rem;
+}
+section{
+    max-width: 20rem;
+    width: 100%;
+    box-shadow: 0 3px 10px rgb(117, 117, 117);
+    margin-bottom: 1.5rem;
+    border-radius: .5rem;
+}
+.item{
+     padding: 1rem 1rem 1.5rem 1rem;
+}
+.item p{
+    color: var(--Grey-400);
+    font-size: .7rem;
+    line-height: .9rem;
+    margin: .7rem 0 2rem 0;
+
+}
+main img{
+   max-width: 2.6rem;
+   height: auto;
+   object-fit: cover;
+   margin-left: 100%;
+   transform: translateX(-100%);
+}
+.card-head{
+    width: 100%;
+     overflow: hidden;
+    height: .5rem;
+    border-radius: .5rem .5rem 0 0;
+}
+.head1{
+    background-color: var(--Cyan);
+}
+.head2{
+    background-color: var(--Red);
+}
+.head3{
+    background-color: var(--Orange);
+}
+.head4{
+    background-color: var(--Blue);
+}
+@media (min-width:768px) {
+    .container{
+    max-width: 50rem;
+    width: 100%;
+    background-color: var(--White);
+    padding: 1rem;
+   
+    }
+    section{
+        max-width: 15rem;
+    }
+   .card{
+    display: grid;
+    place-items: center;
+    grid-template: 1fr 1fr /repeat(3,1fr);
+   }
+    .first{
+    grid-column: 1;
+    grid-row: 1 / span 2;
+   }
+   .second,.third{
+    grid-column: 2;
+   }
+    .fourth{
+    grid-column: 3;
+    grid-row: 1 / span 2;
+   }
+   
+  
+}
